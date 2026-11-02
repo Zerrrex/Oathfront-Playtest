@@ -1,6 +1,6 @@
 # Bannerforge privacy policy
 
-*Last updated: 19 October 2026*
+*Last updated: 2 November 2026*
 
 Bannerforge is the launcher for the games Oathfront and Legion Extreme. This policy explains what information the
 launcher and these games use, and why.
@@ -22,6 +22,18 @@ A Bannerforge account is a username and a password. No e-mail address or other p
 When you start a game while signed in, the launcher passes your sign-in session to that game so it can use Unity's
 online services (Lobby and Relay) to let you play with friends. Other players in a game room see your username and
 messages you send in the in-game chat.
+
+## Friends and parties
+
+If you are signed in, Bannerforge uses Unity's **Friends** and **Lobby** services (part of the same Unity project as
+your account) for friends, parties and party chat.
+
+- Your friend tag (your username followed by a number, such as Name#1234) is how other players add you.
+- Your friends see whether you are online, which Bannerforge game you play and what you are doing in it (for
+  example "In a match"), and the room you host so they can join it. Only accepted friends see this.
+- Party members see each other's usernames, the rooms they host and the party chat. Party chat keeps only each
+  member's last few lines, and a party is deleted by the service once nobody uses it.
+- You can remove or block a friend at any time; blocking hides their invites and messages.
 
 ## Downloads and updates
 
