@@ -26,13 +26,16 @@ messages you send in the in-game chat.
 ## Friends and parties
 
 If you are signed in, Bannerforge uses Unity's **Friends** and **Lobby** services (part of the same Unity project as
-your account) for friends, parties and party chat.
+your account) for friends, parties, party chat and direct messages.
 
 - Your friend tag (your username followed by a number, such as Name#1234) is how other players add you.
 - Your friends see whether you are online, which Bannerforge game you play and what you are doing in it (for
   example "In a match"), and the room you host so they can join it. Only accepted friends see this.
 - Party members see each other's usernames, the rooms they host and the party chat. Party chat keeps only each
   member's last few lines, and a party is deleted by the service once nobody uses it.
+- Direct messages to a friend are passed by Unity's Friends service to that friend while they are online; the service
+  does not hold them for later delivery. Bannerforge keeps a conversation only in the two launchers' memory, and it is
+  gone when you close the launcher or sign out.
 - You can remove or block a friend at any time; blocking hides their invites and messages.
 
 ## Downloads and updates
