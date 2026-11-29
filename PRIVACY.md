@@ -1,6 +1,6 @@
 # Bannerforge privacy policy
 
-*Last updated: 2 November 2026*
+*Last updated: 29 November 2026*
 
 Bannerforge is the launcher for the games Oathfront and Legion Extreme. This policy explains what information the
 launcher and these games use, and why.
@@ -16,6 +16,10 @@ A Bannerforge account is a username and a password. No e-mail address or other p
 - If you choose *Keep me signed in*, your username and password are saved on your PC only, encrypted with
   Windows so that only your Windows user account can read them. *Sign out* deletes them.
 - You can use Bannerforge without an account by choosing *Continue offline*.
+- Legion Extreme can also sign you in itself when you start it without Bannerforge (always the case on a Mac). It
+  sends your username and password to Unity Authentication in the same way. It never saves your password: it keeps
+  only your username and Unity's sign-in session on your computer, so you stay signed in until you choose *Sign out*
+  on its home screen, which deletes both.
 
 ## Playing online
 
@@ -41,7 +45,7 @@ your account) for friends, parties, party chat and direct messages.
 ## Downloads and updates
 
 To install and update games, Bannerforge downloads update information and game files from GitHub
-(github.com). Like any website, GitHub receives your IP address when files are downloaded; see the
+(github.com). The Terminal line that installs Legion Extreme on a Mac downloads it from GitHub in the same way. Like any website, GitHub receives your IP address when files are downloaded; see the
 [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## What we don't do
